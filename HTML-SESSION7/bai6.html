@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BTVN6</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+    <style>
+      body {
+        background-color: #f0f4f8;
+        font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+      }
+
+      .treatment-card {
+        background: #fff;
+        width: 550px;
+        padding: 30px;
+        border-radius: 20px;
+      }
+
+      .card-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        margin-bottom: 20px;
+      }
+
+      .treatment-title {
+        margin: 0;
+        font-size: 28px;
+        font-weight: 700;
+      }
+
+      .status-badge {
+        background-color: rgb(223, 197, 164);
+        color: rgb(179, 111, 23);
+        padding: 6px 12px;
+        border-radius: 20px;
+        font-weight: bold;
+        font-size: 14px;
+      }
+
+      .info-list {
+        list-style: none;
+        padding: 0;
+        margin: 0 0 25px 0;
+      }
+
+      .info-list li {
+        font-size: 18px;
+        margin-bottom: 12px;
+        color: #555;
+      }
+
+      .info-list i {
+        font-size: 16px;
+        margin: 0 5px;
+      }
+
+      .value {
+        font-weight: 700;
+      }
+
+      .treatment-progress h2 {
+        font-size: 20px;
+        margin: 0 0 15px 0;
+        font-weight: 700;
+      }
+
+      .progress-container {
+        background-color: #f0f0f0;
+        height: 12px;
+        border-radius: 10px;
+        overflow: hidden;
+        margin-bottom: 15px;
+      }
+
+      .progress-bar {
+        background-color: greenyellow;
+        height: 100%;
+        border-radius: 10px;
+      }
+
+      .date-info p {
+        margin: 5px 0;
+        font-size: 16px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="treatment-card">
+      <header class="card-header">
+        <h1 class="treatment-title">Niềng răng chỉnh nha</h1>
+        <span class="status-badge">ĐANG ĐIỀU TRỊ</span>
+      </header>
+
+      <section class="card-info">
+        <ul class="info-list">
+          <li>
+            <span class="label"
+              >Bác sĩ <i class="fa-solid fa-user-doctor"></i> :</span
+            >
+            <span class="value">BS. Nguyễn Minh Tâm</span>
+          </li>
+          <li>
+            <span class="label"
+              >Chi phí <i class="fa-solid fa-wallet"></i> :</span
+            >
+            <span class="value">25.000.000 đ</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="treatment-progress">
+        <h2>Tiến trình điều trị</h2>
+        <div class="progress-container">
+          <div class="progress-bar" style="width: 70%"></div>
+        </div>
+
+        <footer class="date-info">
+          <p>Bắt đầu: <time datetime="2025-03-10">10/03/2025</time></p>
+          <p>
+            Dự kiến hoàn thành: <time datetime="2026-03-10">10/03/2026</time>
+          </p>
+        </footer>
+      </section>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BTVN5</title>
+    <style>
+      body {
+        background-color: #f5f7f9;
+        font-family: "Segoe UI", Arial, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0;
+      }
+
+      .service-card {
+        background: #fff;
+        width: 360px;
+        border-radius: 25px;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .promo-badge {
+        position: absolute;
+        top: 15px;
+        right: 15px;
+        background-color: #ff0000;
+        color: #fff;
+        padding: 4px 12px;
+        border-radius: 20px;
+        font-size: 0.8rem;
+        z-index: 2;
+      }
+
+      .card-header {
+        background-color: #3ffffd;
+        padding: 35px 20px;
+        text-align: center;
+      }
+
+      .card-header h1 {
+        margin: 0;
+        font-size: 25px;
+        font-weight: 800;
+        color: #000;
+      }
+
+      .card-content {
+        padding: 20px 30px;
+      }
+
+      .info-list {
+        margin: 0;
+      }
+
+      .info-item {
+        display: flex;
+        border-bottom: 1px solid #f0f0f0;
+        padding: 15px 0;
+        font-size: 18px;
+      }
+
+      .info-item dt {
+        color: #333;
+      }
+
+      .info-item dd {
+        margin: 0;
+        font-weight: 500;
+      }
+
+      .text-green {
+        color: #00c800;
+        font-weight: 700;
+      }
+
+      .price-item {
+        border-bottom: none;
+        margin-top: 5px;
+      }
+
+      .card-footer {
+        padding: 0 30px 30px;
+      }
+
+      .btn-submit {
+        width: 100%;
+        background-color: #00eaff;
+        border: none;
+        padding: 15px;
+        border-radius: 40px;
+        font-weight: 700;
+        transition: 0.3s ease;
+      }
+
+      .btn-submit:hover {
+        background-color: #00d8eb;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="service-card">
+      <strong class="promo-badge">HOT</strong>
+
+      <header class="card-header">
+        <h1>GÓI CHĂM SÓC RĂNG</h1>
+      </header>
+
+      <section class="card-content">
+        <dl class="info-list">
+          <div class="info-item">
+            <dt>Dịch vụ:</dt>
+            <dd class="text-green">Tẩy trắng răng</dd>
+          </div>
+
+          <div class="info-item">
+            <dt>Công nghệ:</dt>
+            <dd>Laser Whitening</dd>
+          </div>
+
+          <div class="info-item">
+            <dt>Thời gian:</dt>
+            <dd class="text-green">60 phút</dd>
+          </div>
+
+          <div class="info-item">
+            <dt>Bảo hành:</dt>
+            <dd class="text-green">6 tháng</dd>
+          </div>
+
+          <div class="info-item price-item">
+            <dt>Giá ưu đãi:</dt>
+            <dd class="text-green">1.600.000 đ</dd>
+          </div>
+        </dl>
+      </section>
+
+      <footer class="card-footer">
+        <button type="button" class="btn-submit">ĐẶT LỊCH NGAY</button>
+      </footer>
+    </div>
+  </body>
+</html>

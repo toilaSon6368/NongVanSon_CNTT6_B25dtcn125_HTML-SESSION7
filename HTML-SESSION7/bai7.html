@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BTVN7</title>
+    <style>
+      .feedback-container {
+        width: 500px;
+        padding: 30px;
+        border: 1px solid #333;
+        font-family: sans-serif;
+        margin: 20px auto;
+      }
+
+      .form-title {
+        color: #0b6653;
+        text-align: center;
+        font-size: 28px;
+        margin-bottom: 25px;
+      }
+
+      .form-group {
+        margin-bottom: 15px;
+      }
+
+      .form-group label {
+        display: block;
+        font-weight: bold;
+        color: #0b6653;
+        margin-bottom: 8px;
+        font-size: 18px;
+      }
+
+      .form-group input,
+      .form-group select,
+      .form-group textarea {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        box-sizing: border-box;
+        font-size: 16px;
+      }
+
+      .form-group textarea::placeholder,
+      .form-group input::placeholder {
+        color: #999;
+      }
+
+      .btn-submit {
+        width: 100%;
+        background-color: #12998b;
+        color: white;
+        padding: 12px;
+        border: none;
+        border-radius: 5px;
+        font-size: 18px;
+        cursor: pointer;
+        margin-top: 10px;
+      }
+
+      .btn-submit:hover {
+        background-color: #0e7a6f;
+      }
+    </style>
+  </head>
+
+  <body>
+    <section class="feedback-container">
+      <header>
+        <h1 class="form-title">Biểu Mẫu Feedback Phòng Khám Nha Khoa</h1>
+      </header>
+
+      <form class="feedback-form">
+        <div class="form-group">
+          <label for="fullname">Họ và tên</label>
+          <input type="text" id="fullname" placeholder="Nhập họ tên" />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="example@gmail.com" />
+        </div>
+
+        <div class="form-group">
+          <label for="service">Dịch vụ đã sử dụng</label>
+          <select id="service">
+            <option>Khám răng tổng quát</option>
+            <option>Niềng răng</option>
+            <option>Tẩy trắng răng</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="rating">Mức độ hài lòng</label>
+          <select id="rating">
+            <option>Rất hài lòng</option>
+            <option>Hài lòng</option>
+            <option>Bình thường</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="comment">Nội dung phản hồi</label>
+          <textarea
+            id="comment"
+            rows="5"
+            placeholder="Hãy cho chúng tôi biết cảm nhận của bạn..."
+          ></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit">Gửi feedback</button>
+      </form>
+    </section>
+  </body>
+</html>
